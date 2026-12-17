@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://drr4vbvgweb6r"]
+
+[ext_resource type="PackedScene" uid="uid://c1nw7b2atobfi" path="res://portfolio.glb" id="1_m7jah"]
+[ext_resource type="Script" uid="uid://dv4dmanyfc36e" path="res://scripts/camera/camera_3d.gd" id="2_7bpsx"]
+
+[node name="portfolio" instance=ExtResource("1_m7jah")]
+
+[node name="Camera3D" type="Camera3D" parent="." index="6"]
+transform = Transform3D(0.94878787, 0.15526588, -0.27512574, 0, 0.8708881, 0.49148145, 0.31591403, -0.46631163, 0.82628804, -0.35332245, 1.2726493, 1.1227146)
+script = ExtResource("2_7bpsx")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." index="7"]
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." index="8"]
+transform = Transform3D(0.9973451, -0.06463061, 0.03355143, 0, 0.46074203, 0.88753414, -0.072820425, -0.8851778, 0.4595188, -0.29371202, 1.6728313, 0.53468806)
+light_energy = 1.5
+spot_range = 5.166964
+spot_angle = 49.935505
